@@ -34,7 +34,13 @@ I also explained in the notebook why recall is important for spam detection: a l
 
 Results
 
-The full evaluation of both models, with confusion matrices and the comparison table, is in the notebook.
+Results
+
+Multinomial Naive Bayes: accuracy 0.970, precision 1.000, recall 0.779, F1-score 0.875
+
+Logistic Regression: accuracy 0.968, precision 0.991, recall 0.765, F1-score 0.864
+
+Naive Bayes is slightly better and did not mark any normal message as spam, but both models are very close. Both miss about 1 in 5 spam messages, so recall is the weak point.
 
 Files in this folder
 
